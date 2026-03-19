@@ -1,0 +1,105 @@
+Mastering ANGULAR 
+=================
+
+
+1- Cours dont la connaissance est consédérés commme acquise avant le cours Academy ANGULAR-PROJECT
+==================================================================================================
+Le contenu de ces 3 cours est considéré comme aquis, 
+un recapitulatif sera fait avant d'aller plus loin.
+	
+	- Angular: Getting Started
+	by Deborah Kurata
+	https://app.pluralsight.com/library/courses/angular-2-getting-started-update
+
+	- Angular Reactive Forms
+	by Deborah Kurata
+	https://app.pluralsight.com/library/courses/angular-2-reactive-forms
+
+	Pour le cours uniquement les 6 premiers chapitre jusque "Mapping Returned Data" compris
+	sont consédérés comme acquis.
+	- RxJS in Angular: Reactive Development 
+	by Deborah Kurata
+	https://app.pluralsight.com/library/courses/rxjs-angular-reactive-development/table-of-contents
+
+3- Others
+=========
+
+Marmicode (en français)
+	https://guide-angular.wishtack.io/
+	Un guide complet (y compris testing, change Detection) avec une approche bien technique mais concise
+	(pas bisounours donc) 
+
+install compatibility Angular vs NodeJS
+	https://gist.github.com/LayZeeDK/c822cc812f75bb07b7c55d07ba2719b3
+
+my-librairies public
+		https://www.npmjs.com/settings/gpeel/packages
+		  @gpeel/plog
+		  @gpeel/m-validators
+		  @gpeel/my-perf-tools
+		  @gpeel/my-rest-spring-data-model
+
+Online Tutorials (not free)
+	https://egghead.io/   
+	https://app.pluralsight.com/library/
+	https://ultimatecourses.com/blog/rxjs-observables-observers-operators
+	https://ultimatecourses.com/learn/angular-pro
+
+ES6
+	https://github.com/lukehoban/es6features
+
+Typescript
+	https://www.typescriptlang.org/play/index.html
+	Type Guards and null Guards
+	https://www.typescriptlang.org/docs/handbook/advanced-types.html
+	TS standard Omit/Exclude/Pick/Partial types for data manipulation (DTO extraction, bean copy ..)
+	https://www.typescriptlang.org/docs/handbook/utility-types.html
+	https://levelup.gitconnected.com/advanced-typescript-types-with-examples-1d144e4eda9e
+
+Kara on Angular Forms
+	https://www.youtube.com/watch?v=xYv9lsrV0s4&t=1142s
+	Advanced principles
+	https://www.youtube.com/watch?v=CD_t3m2WMM8&t=5s
+
+
+Immutable Patterns
+	https://redux.js.org/recipes/structuring-reducers/immutable-update-patterns 
+	https://redux.js.org/recipes/using-object-spread-operator
+
+
+Comparing different State solutions : NgRx, NGXS, Akita
+-----------------------------------------------------
+	https://ordina-jworks.github.io/angular/2018/10/08/angular-state-management-comparison.html
+	https://itnext.io/ngxs-thoughts-patterns-architecture-and-best-practices-c991c42618d9
+	https://github.com/salesforce/akita
+	https://www.ngxs.io/getting-started
+
+Opening our point of view ...
+	- In my mind, this is also why NGXS is better, it is (much) more Action-centric than ngRx
+	https://medium.com/@bradfordlemley/why-state-management-is-all-wrong-ca9f3bbde869
+	- A discuter masi cet article est complètement à coté, poser la question pourquoi ?
+	https://www.journaldunet.com/solutions/dsi/1487396-surtout-pas-de-redux-avec-angular/
+
+Cache with RxjS
+	https://blog.thoughtram.io/angular/2018/03/05/advanced-caching-with-rxjs.html
+
+Auto unsubscribe from RxjS
+=========================
+	https://github.com/ngneat/until-destroy
+	https://medium.com/angular-in-depth/the-best-way-to-unsubscribe-rxjs-observable-in-the-angular-applications-d8f9aa42f6a0
+
+Angular libraries
+=================
+	https://github.com/ngneat/dirty-check-forms
+	https://www.npmjs.com/package/@gpeel/my-validators
+	https://github.com/gpeel/my-validators
+	https://www.npmjs.com/package/@gpeel/plog
+	https://github.com/gpeel/plog
+	https://github.com/gpeel/my-perf-tools
+
+JS loop
+=======
+	2 videos to fully understand the mechanics
+	https://www.youtube.com/watch?time_continue=6&v=8aGhZQkoFbQ  
+	https://www.youtube.com/watch?time_continue=1271&v=u1kqx6AenYw
+

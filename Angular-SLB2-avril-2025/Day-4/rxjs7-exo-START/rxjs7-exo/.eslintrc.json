@@ -1,0 +1,86 @@
+{
+  "root": true,
+  "ignorePatterns": [
+    "projects/**/*"
+  ],
+  "overrides": [
+    {
+      "files": [
+        "*.ts"
+      ],
+      "parserOptions": {
+        "project": [
+          "tsconfig.json"
+        ]
+      },
+      "extends": [
+        "eslint:recommended",
+        "plugin:@typescript-eslint/eslint-recommended",
+        "plugin:@typescript-eslint/recommended"
+      ],
+      "rules": {
+        "no-console": "off",
+        "@typescript-eslint/ban-ts-comment": 0,
+        "@typescript-eslint/no-inferrable-types": 0,
+        "prefer-arrow/prefer-arrow-functions": [
+          "off",
+          {
+            "disallowPrototype": true,
+            "singleReturnOnly": false,
+            "classPropertiesAllowed": false
+          }
+        ],
+        "prefer-arrow-callback": [
+          "error",
+          {
+            "allowNamedFunctions": false
+          }
+        ],
+        "@typescript-eslint/no-non-null-assertion": "off",
+        "no-shadow": "off",
+        "@typescript-eslint/no-shadow": "error",
+        "@typescript-eslint/naming-convention": [
+          "warn",
+          {
+            "selector": "enum",
+            "format": [
+              "camelCase"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "files": [
+        "*.js"
+      ],
+      "env": {
+        "node": true
+      },
+      "parserOptions": {
+        "sourceType": "module",
+        "ecmaVersion": 2018
+      },
+      "extends": [
+        "eslint:recommended"
+      ],
+      "rules": {
+        "prefer-arrow/prefer-arrow-functions": [
+          "off",
+          {
+            "disallowPrototype": true,
+            "singleReturnOnly": false,
+            "classPropertiesAllowed": false
+          }
+        ],
+        "prefer-arrow-callback": [
+          "off",
+          {
+            "allowNamedFunctions": true
+          }
+        ],
+        "no-shadow": "off"
+      }
+    }
+  ]
+}

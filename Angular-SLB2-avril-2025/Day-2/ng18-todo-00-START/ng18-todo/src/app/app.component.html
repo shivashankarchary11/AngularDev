@@ -1,0 +1,122 @@
+<section class="bg-image">
+  <div class="container py-5">
+    <div class="row d-flex justify-content-center align-items-center">
+      <div class="col col-8">
+
+        <!-- Header -->
+        <header class="custom-header">
+          <div class="container">
+            <h1 class="custom-h1">
+              Todo App
+              <fa-icon [icon]="faCoffee"></fa-icon>
+            </h1>
+          </div>
+        </header>
+
+        <!-- Main Todo Card -->
+        <div class="card custom-card">
+          <div class="card-body p-4">
+
+            <!-- Form to add new todo -->
+            <form class="todo-form-input" (ngSubmit)="onAddTodo()">
+              <div class="form-outline flex-fill">
+                <input
+                  class="form-control"
+                  placeholder="Type a new task ..."
+                  autocomplete="off"
+                  autofocus
+                  [formControl]="todoInput"
+                />
+              </div>
+              <button class="custom-button" type="submit">Add</button>
+            </form>
+
+            <!-- Filters + Toggle All -->
+            <div class="d-flex align-items-center mb-4 mt-3">
+              <!-- Toggle All Checkbox -->
+              <input
+                type="checkbox"
+                class="me-3 form-check-input toggle-all-checkbox"
+                #toggleAllCheckbox
+                (change)="onToggleAll(toggleAllCheckbox.checked)"
+              />
+
+              <!-- Filter Buttons -->
+              <button
+                class="m-1 custom-button"
+                data-test="filter-button-all"
+                (click)="filtering = TODO_FILTER_ENUM.ALL"
+              >
+                All
+              </button>
+              <button
+                class="m-1 custom-button"
+                data-test="filter-button-active"
+                (click)="filtering = TODO_FILTER_ENUM.ACTIVE"
+              >
+                Active
+              </button>
+              <button
+                class="m-1 custom-button"
+                data-test="filter-button-completed"
+                (click)="filtering = TODO_FILTER_ENUM.COMPLETED"
+              >
+                Completed
+              </button>
+            </div>
+
+            <!-- Todo List -->
+            <div class="list-content">
+              <ul class="list-group mb-0">
+                @for (todo of (todos | filtering: filtering); track todo.id) {
+                  <li
+                    class="custom-li"
+                    [class.line-through]="todo.completed"
+                    data-test="todo-item-li"
+                  >
+                    <div class="d-flex align-items-center flex-grow-1">
+                      <input
+                        type="checkbox"
+                        class="form-check-input me-2"
+                        data-test="todo-item-checkbox"
+                        [checked]="todo.completed"
+                        (change)="onToggleOne(todo)"
+                      />
+                      <label
+                        data-test="todo-item-label"
+                        [for]="'todo' + todo.id"
+                      >
+                        {{ todo.label | uppercase }}
+                      </label>
+                    </div>
+                    <button
+                      class="btn btn-sm"
+                      (click)="onRemoveTodo(todo)"
+                      data-test="remove-todo"
+                    >
+                      <fa-icon [icon]="faRemove"></fa-icon>
+                    </button>
+                  </li>
+                }
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <!-- Remaining Tasks -->
+        <div class="card custom-card mt-3">
+          <div class="card-body custom-padding" data-test="remaining-message">
+            @if (remainingTodos === 0) {
+              🎉 All done!
+            } @else {
+              {{ remainingTodos }} {{ remainingTodos === 1 ? 'task' : 'tasks' }} left
+            }
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Debug JSON view -->
+<pre>{{ todos | json }}</pre>

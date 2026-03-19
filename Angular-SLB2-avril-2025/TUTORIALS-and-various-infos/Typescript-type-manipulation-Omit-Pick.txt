@@ -1,0 +1,45 @@
+
+
+https://www.typescriptlang.org/docs/handbook/advanced-types.html
+
+// We could define your own new MyOmit type :
+// https://levelup.gitconnected.com/advanced-typescript-types-with-examples-1d144e4eda9e
+
+type MyOmit<T, K extends keyof T> = Pick<T, Exclude<keyof T, K>>;
+
+Details on keyof and Exclude
+============================
+keyof T => return a UNION type of string like :  'id' |'version' | 'title' | 'author'
+
+type T00 = Exclude<"a" | "b" | "c" | "d", "a" | "c" | "f">;  // "b" | "d"
+type T01 = Extract<"a" | "b" | "c" | "d", "a" | "c" | "f">;  // "a" | "c"
+
+
+export class Book {
+
+    version: number = 0;
+    // (1, 'Brave New World222', 'Aldous Huxley'
+
+    constructor(public id: number,
+                public title: string,
+                public author?: string) {
+    }
+
+    /**
+    * typescript standard definition of Pick
+     * type Pick<T, K extends keyof T> = {[P in K]: T[P];};
+     */
+    static extractDto({title, author}: Book): Pick<Book, 'title' & 'author'> {
+        return {title, author};
+    }
+
+    static extractDto2({id, ...noId}: Book): Omit<Book, 'id'> {
+        return {...noId};
+    }
+
+    static extractDto3({id, version, ...noIdVersion}: Book)
+        : Pick<Book, Exclude< keyof Book, 'id'|'version'>> {
+        return {...noIdVersion};
+    }
+
+}

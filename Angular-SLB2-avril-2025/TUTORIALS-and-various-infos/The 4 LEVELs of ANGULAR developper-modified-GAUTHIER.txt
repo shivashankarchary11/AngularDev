@@ -1,0 +1,167 @@
+
+
+Original From:
+
+https://medium.com/@venkateshb-03/angular-developer-roadmap-2025-things-every-budding-angular-developer-should-know-86061c84a0f9
+
+Modified by Gauthier PEEL.
+
+
+Level 0 => Javascript and Typescript and HTML/CSS
+=================================================
+
+Also don't forget to Learn Javascript + HTML + CSS first!
+
+Mandatory knowledge to every Developper in JS =>
+https://medium.com/@venkateshb-03/front-end-roadmap-things-every-frontend-developer-should-know-for-surviving-up-to-2050-b0051f4df8c8
+https://roadmap.sh/frontend
+
+Also 
+	JS is a single threaded non blocking aysnchronous language!
+	=> explained simply here
+	https://www.youtube.com/watch?time_continue=6&v=8aGhZQkoFbQ
+	More realistic and extends on the same subject
+	https://www.youtube.com/watch?time_continue=1271&v=u1kqx6AenYw
+
+Learn Typescript and its concepts like
+	Structural Typing
+	Type Interface
+	Union Types
+	Built-in Types : Enum
+	strictNullChecks concept in tsconfig.json
+	Type Guards
+	Generics
+	Advanced: Typescript Decorators
+
+
+
+Level 1 => Learn Angular Basics 1 — https://angular.io /
+========================================================
+
+1. Angular CLI
+	Using that how to create an angular application 
+	and creating modules, components, services, etc.
+	Example For Creating Component:- ng g c ComponentName or ng generate c ComponentName
+
+2 Angular File Structure-Like 
+	How the components are organized in like modules, and their components, services, etc.
+
+3. Templates (Data Binding)
+	Interpolation
+	Property Binding
+	Event Binding
+	#ref variables
+
+4. Two-way Data Binding => ngModel Template Forms API, Reactive Forms API
+
+5. Components and Directives
+	Component (ts + html + css) a kind of webcomponent
+	Structural Directives- *ngFor ,*ngIf,*ngSwitch,etc (Rendering Topics)
+	Attribute Directives- like [ngClass],[ngStyle] ,etc
+
+6. Basic Rxjs (to enable correct Reactive Forms ...)
+
+7. Forms- Reactive Forms and Template Driven Form, Inputs, and Validation
+	Template Driven Form is deprecated but for legacy usage and understand it, don't to use it anymore
+
+8. Services, Dependency Injection.
+	Types of token and How to implement it:
+		provide : class or 	Injection Token
+		and 4 specific options that can be used to create a dependency:
+			useClass : Class Provider  (default)
+			useValue: Value Provider
+			useFactory: Factory Provider
+			useExisting: Class as Alias Provider
+
+9. HTTP Client and Interceptor
+
+10. Lifecycle Hooks
+
+11. Routing & Guards
+
+12. Pipes
+
+
+Level 2 => Learn RxJS and state management libraries
+=====================================================
+
+RXJS
+	1. RxJS Basics(https://rxjs.dev/guide/overview)
+	2. Learn the Difference Between RxJS and Promise and Pull Method Vs Push Method.
+	3. Observable Pattern
+	4. Observable Lifecycle -Creation, Subscription, Execution, and Destruction
+	5. Marbles Diagram (https://rxmarbles.com/)
+	6. Operators
+	7. Observable & Operator and Subject - types like BehaviouralSubject, AsyncSubject, and ReplaySubject and the difference between Observable and SubJect.
+
+State Management by Hand using a state service (@Injectable) with an internal BehaviorSubject
+
+State Management with a framework: NGXS
+	NGXS is the best choice so far =>  NGXS is a state management pattern and library for Angular. 
+		NgRx (another Redux framework) is not that well typed and difficult to deal with feedback: 
+		 - @Effect is not advisable to use.
+		Akita (also aonther framework) is also very good but less widespread
+		Elf is very young and RxJS intensive, making it more difficult to grasp for average developper
+	NGXS is the easiest to understand and use. Concepts are clearly implemented.	
+	NGXS acts as a single source of truth for your application's state - providing simple rules for predictable state mutations. NGXS is modeled after the CQRS pattern - a pattern implemented by all state management "Redux-like" libraries .
+
+
+Level 3 => Angular advanced topics
+==================================
+
+Knowing the difference between Just-in-Time (JiT) and Ahead-of-Time (AoT) compilation:
+ok but in Angular 14+ all is AOT meaning that all HTML of Components are tranformed into JS when compiling (so all in AOT).
+
+1. Creating Custom Pipes
+	and pure=true principle
+2. Modules and Lazy Loading
+3. Custom mechanics to validate easily Forms 
+	- have a look at @ngneat/error-tailor then use or copy/paste in your project @gpeel/my-validator
+3. Performance mechanics and tools to get feedback
+	DoCheck log and {{counterIncrementLog()}}
+	OnPush and immutability principle
+		async in OnPush
+		cd.markForCheck
+4. Creating Custom Directives
+5. Creating ControlValueAccesssor @Component
+6. Zones
+
+More Advanced and useful in specific contexts
+	5. Create Custom Decorators
+	6. Learn Angular Dev Tools (not always precise enough so real usability is poor) 
+	   and RxJS Watcher(Chrome Extenstion is available)
+	7. Server Side Rendering using Angular Universal : PWA (when needed)
+
+
+Level 4 => Testing Angular App
+==============================
+1. Testing Pipes
+2. Services with Deps
+3. Component Bindings
+4. Testing Directives
+5. Testing Component fully (ts logic + Templates)
+
+Types of testing and their libraries need to learn
+
+	Unit Testing
+		A. Jasmine, Karma 
+		B. Jest
+	End-to-End Testing 
+		C. Protractor (obsolete now, so not worth learning any more, except if you have a legacy project of course)
+		D.  Cypress
+	Integration Testing- Karma/Jasmine or Cypress Component testing option
+	testing Strategies	
+		- PageObject, Testing Module, Test Harness
+		- Shallow vs Deep integration testing
+		- mocking : Jasmine Spies, ng-mocks
+		- angular mocking : HttpClientTestingModule and RouterTestingModule
+
+
+
+Study Plan
+- Create a Calculator APP, 
+- Do some CRUD APP like TODO APP with locally storing the data and updating Data using Reactive Form. 
+- Do some CRUD APP with API Integration (use Public APIs or custom API for that) 
+	- use HTTP Client and RxJS and State Management libraries like NGXS. 
+	- Implement Interceptor, Guards, Custom Directive, and Custom Pipes in it. 
+- Start Testing those APPs

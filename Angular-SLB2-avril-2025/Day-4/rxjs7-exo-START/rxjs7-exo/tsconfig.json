@@ -1,0 +1,27 @@
+{
+  "compileOnSave": true,
+  "compilerOptions": {
+    "allowJs": true,
+    "noImplicitAny": false,
+    "outDir": "./dist",
+    "rootDir": "src",
+    "sourceMap": false,
+    "declaration": false,
+    "module": "commonjs",
+    "moduleResolution": "node",
+    "emitDecoratorMetadata": true,
+    "experimentalDecorators": true,
+    "noEmitOnError": false,
+    "target": "es2017",
+    "typeRoots": [],
+    "lib": [
+      "es2020",
+      "dom"
+    ]
+  },
+  "exclude": [
+    "./dist",
+    "./business-example",
+    "./src/05-testing-cache/cache-tek-comparison"
+  ]
+}

@@ -1,0 +1,48 @@
+URLs
+
+
+Online Tutorials
+================
+https://egghead.io/
+https://app.pluralsight.com/library/
+https://ultimatecourses.com/blog/rxjs-observables-observers-operators
+https://ultimatecourses.com/learn/angular-pro
+
+
+JS loop
+=======
+	2 videos to fully understand the mechanics
+	https://www.youtube.com/watch?time_continue=6&v=8aGhZQkoFbQ  
+	https://www.youtube.com/watch?time_continue=1271&v=u1kqx6AenYw
+
+
+ES6
+====
+	https://github.com/lukehoban/es6features
+
+Typescript
+==========
+	https://www.typescriptlang.org/play/index.html
+
+	Type Guards and null Guards
+	https://www.typescriptlang.org/docs/handbook/advanced-types.html
+	
+	TS standard Omit/Exclude/Pick/Partial types for data manipulation (DTO extraction, bean copy ..)
+	https://www.typescriptlang.org/docs/handbook/utility-types.html
+	https://levelup.gitconnected.com/advanced-typescript-types-with-examples-1d144e4eda9e
+
+
+Immutable Patterns
+==================
+	https://redux.js.org/recipes/structuring-reducers/immutable-update-patterns 
+	https://redux.js.org/recipes/using-object-spread-operator
+
+RxJS
+====
+	Cache RxjS
+	https://blog.thoughtram.io/angular/2018/03/05/advanced-caching-with-rxjs.html
+
+	AUto unsubscribe from RxjS
+	https://github.com/ngneat/until-destroy
+	https://medium.com/angular-in-depth/the-best-way-to-unsubscribe-rxjs-observable-in-the-angular-applications-d8f9aa42f6a0
+

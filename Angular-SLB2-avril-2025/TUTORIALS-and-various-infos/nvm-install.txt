@@ -1,0 +1,22 @@
+https://github.com/coreybutler/nvm-windows
+
+DOWNLOAD => https://github.com/coreybutler/nvm-windows/releases
+
+scroller => https://github.com/coreybutler/nvm-windows/releases/download/1.1.11/nvm-setup.exe
+
+
+- desintaller le Nodejs de windows si vous en avez une version déja installée
+- installer nvm
+- faire installer node à nvm => 
+	nvm install 18     
+ va installer la dernière version 18
+ - lister les nodes maintenant dispo
+    nvm list
+    	18.16.1
+ - activer la version que l'on veut
+    nvm use 18.16.1
+ - verifier que la bonne version est activée
+ 	nvm list
+ 	* 18.16.1
+
+ 	
